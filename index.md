@@ -5,7 +5,7 @@ title: About Me
 
 <div style="text-align: center; margin-top: 2rem; margin-bottom: 2rem;">
 
-<h1 style="margin-bottom: 0.5rem;">{{ YOUR_NAME }}</h1>
+<h1 style="margin-bottom: 0.5rem;">Ananya Srivastava</h1>
 
 <p style="font-size: 1.05rem; margin: 0.5rem 0;">
   <strong>{{ YOUR_DOMAIN / SPECIALIZATION }}</strong><br>
